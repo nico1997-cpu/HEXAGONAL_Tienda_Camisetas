@@ -330,3 +330,4 @@ curl -X PATCH http://localhost:8080/api/productos/6/tallas/M/stock \
   -H "Content-Type: application/json" \
   -d '{"stock": 15}'
 ```
+NOMBRES DE LOS INTEGRANTES:Juan Pablo Garzón Meza, Nicolas Romero Duque y Sebatian Prada.
